@@ -13,5 +13,4 @@ const QualificationSchema = new mongoose.Schema({
   description: { type: String, trim: true }
 })
 
-// Third argument forces the exact collection name "qualifications"
 export default mongoose.model('Qualification', QualificationSchema, 'qualifications')

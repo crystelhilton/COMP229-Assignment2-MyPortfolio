@@ -72,7 +72,7 @@ function Services() {
   return (
     <main className="services-page">
 
-      {/* Introduces the services I offer */}
+      {/* services intro */}
       <section className="services-hero">
         <div className="section-container">
 
@@ -93,7 +93,7 @@ function Services() {
       </section>
 
 
-      {/* Displays my services and related technical skills */}
+      {/* services */}
       <section className="services-list-section">
         <div className="section-container">
 
@@ -143,7 +143,7 @@ function Services() {
       </section>
 
 
-      {/* Explains the approach I use when working on solutions */}
+      {/* my approach */}
       <section className="services-approach">
 
         <div className="section-container services-approach-grid">

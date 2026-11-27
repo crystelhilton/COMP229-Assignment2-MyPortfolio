@@ -1,8 +1,13 @@
+import * as projectApi from '../api/api-project.js'
+import RecordList from '../components/RecordList'
+
+const api = { ...projectApi, idName: 'projectId', objectName: 'project' }
+
 function Projects() {
   return (
     <main className="projects-page">
 
-      {/* Introduces my selected projects */}
+      {/* projects intro */}
       <section className="projects-hero">
         <div className="section-container">
 
@@ -23,7 +28,7 @@ function Projects() {
       </section>
 
 
-      {/* Tableau Project */}
+      {/* tableau project */}
       <section className="project-section">
         <div className="section-container">
 
@@ -50,7 +55,7 @@ function Projects() {
                 organized, and accessible visual format.
               </p>
 
-              {/* Technologies used in the project */}
+              {/* tools used */}
               <div className="project-tags">
                 <span>Tableau</span>
                 <span>Data Analysis</span>
@@ -58,7 +63,7 @@ function Projects() {
                 <span>Health Data</span>
               </div>
 
-              {/* Opens the full Tableau project */}
+              {/* tableau link */}
               <a
                 href="https://public.tableau.com/views/OntarioMortalityTrends20132023CrystelHilton/OntarioMortalityDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link"
                 target="_blank"
@@ -74,7 +79,7 @@ function Projects() {
           </div>
 
 
-          {/* Displays the live Tableau dashboard */}
+          {/* dashboard */}
           <div className="project-visual tableau-visual">
 
             <iframe
@@ -90,7 +95,7 @@ function Projects() {
       </section>
 
 
-      {/* Zemi Restaurant Project */}
+      {/* zemi restaurant project */}
       <section className="project-section">
         <div className="section-container">
 
@@ -117,7 +122,7 @@ function Projects() {
                 navigation, menu content, and interactive features.
               </p>
 
-              {/* Technologies used in the project */}
+              {/* tools used */}
               <div className="project-tags">
                 <span>HTML</span>
                 <span>CSS</span>
@@ -125,7 +130,7 @@ function Projects() {
                 <span>Web Design</span>
               </div>
 
-              {/* Opens the live restaurant website */}
+              {/* website link */}
               <a
                 href="http://studentweb.cencol.ca/chilton/home.html"
                 target="_blank"
@@ -141,7 +146,7 @@ function Projects() {
           </div>
 
 
-          {/* Browser-style preview of the Zemi website */}
+          {/* website preview */}
           <div className="project-visual website-visual">
 
             <div className="browser-preview">
@@ -215,7 +220,7 @@ function Projects() {
       </section>
 
 
-      {/* Database Project */}
+      {/* database project */}
       <section className="project-section database-project">
         <div className="section-container">
 
@@ -242,7 +247,7 @@ function Projects() {
                 wishlist, and vendor information.
               </p>
 
-              {/* Database technologies and concepts */}
+              {/* tools used */}
               <div className="project-tags">
                 <span>Oracle SQL</span>
                 <span>Database Design</span>
@@ -255,7 +260,7 @@ function Projects() {
           </div>
 
 
-          {/* Explains the main database process */}
+          {/* how it works */}
           <div className="database-case-study">
 
             <p className="section-label">
@@ -272,7 +277,7 @@ function Projects() {
             </p>
 
 
-            {/* Visualizes the main database flow */}
+            {/* database flow */}
             <div className="database-flow">
 
               <div className="flow-node">
@@ -347,7 +352,7 @@ function Projects() {
             </div>
 
 
-            {/* Shows other areas supported by the database */}
+            {/* other parts */}
             <div className="database-capabilities">
 
               <article>
@@ -436,7 +441,7 @@ function Projects() {
             </div>
 
 
-            {/* Summarizes the database project outcome */}
+            {/* outcome */}
             <div className="database-outcome">
 
               <p className="section-label">
@@ -457,6 +462,8 @@ function Projects() {
 
         </div>
       </section>
+
+      <RecordList label="Project" api={api} />
 
     </main>
   )

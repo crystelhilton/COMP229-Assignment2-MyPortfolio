@@ -23,7 +23,7 @@ const list = async (req, res) => {
   }
 }
 
-// Runs whenever a route contains :contactId and attaches the document to req
+// find contact by id
 const contactByID = async (req, res, next, id) => {
   try {
     const contact = await Contact.findById(id)

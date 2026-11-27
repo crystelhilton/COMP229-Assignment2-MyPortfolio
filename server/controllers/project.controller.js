@@ -23,7 +23,7 @@ const list = async (req, res) => {
   }
 }
 
-// Runs whenever a route contains :projectId and attaches the document to req
+// find project by id
 const projectByID = async (req, res, next, id) => {
   try {
     const project = await Project.findById(id)

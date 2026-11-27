@@ -918,7 +918,7 @@ footer p {
 
 }
 
-/* Reduces animation for accessibility */
+/* less animation */
 
 @media (prefers-reduced-motion: reduce) {
 
@@ -1304,7 +1304,7 @@ footer p {
 
 }
 
-/* Resume button used by About.jsx */
+/* resume button */
 .resume-button {
 
   margin-top: 20px;
@@ -4039,7 +4039,7 @@ footer p {
   }
 
 }
-/* Live Tableau dashboard preview */
+/* tableau dashboard */
 
 .tableau-visual {
   width: 100%;
@@ -4065,7 +4065,7 @@ footer p {
     height: 500px;
   }
 }
-/* Keeps the View Projects button clickable */
+/* view projects button */
 
 .projects-callout {
   position: relative;
@@ -4082,8 +4082,144 @@ footer p {
   pointer-events: auto;
 }
 
-/* Decorative layers should not block links */
+/* background shapes */
 .projects-callout::before,
 .projects-callout::after {
   pointer-events: none;
+}
+
+.nav-user {
+  color: #6941a5;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.nav-signout {
+  padding: 8px 14px;
+  background: transparent;
+  border: 1.5px solid #623b92;
+  border-radius: 5px;
+  color: #623b92;
+  font-family: inherit;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.nav-signout:hover {
+  background: #623b92;
+  color: #ffffff;
+}
+
+.auth-page {
+  padding: 70px 0 90px;
+}
+
+.auth-card {
+  max-width: 460px;
+  margin: 0 auto;
+  padding: 40px;
+  background: #ffffff;
+  border: 1px solid #e7e0ef;
+  border-radius: 8px;
+}
+
+.auth-card h1 {
+  margin-bottom: 24px;
+  color: #2d2336;
+}
+
+.form-error {
+  color: #b42318;
+  font-size: 0.85rem;
+}
+
+.form-success {
+  color: #1f7a4d;
+  font-size: 0.9rem;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.records-section {
+  padding: 70px 0;
+  border-top: 1px solid #e7e0ef;
+}
+
+.records-section h2,
+.records-section h1 {
+  margin-bottom: 14px;
+  color: #2d2336;
+}
+
+.records-note {
+  color: #6f6479;
+  font-size: 0.88rem;
+  margin-bottom: 20px;
+}
+
+.records-grid {
+  margin: 26px 0 36px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.record-card {
+  padding: 22px;
+  background: #fbfafc;
+  border: 1px solid #e7e0ef;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.record-card h3 {
+  color: #392b46;
+  font-size: 1.05rem;
+}
+
+.record-date,
+.record-meta {
+  color: #6f6479;
+  font-size: 0.8rem;
+}
+
+.record-actions {
+  margin-top: auto;
+  display: flex;
+  gap: 10px;
+}
+
+.record-actions button,
+.record-cancel {
+  padding: 7px 14px;
+  background: #ffffff;
+  border: 1.5px solid #623b92;
+  border-radius: 5px;
+  color: #623b92;
+  font-family: inherit;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.record-actions button.danger {
+  border-color: #b42318;
+  color: #b42318;
+}
+
+.record-form {
+  max-width: 720px;
+  padding: 30px;
+  background: #ffffff;
+  border: 1px solid #e7e0ef;
+  border-radius: 8px;
+}
+
+.record-form h3 {
+  color: #392b46;
 }

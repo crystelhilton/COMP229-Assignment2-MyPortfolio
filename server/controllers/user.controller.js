@@ -2,10 +2,11 @@ import User from '../models/user.model.js'
 import extend from 'lodash/extend.js'
 import errorHandler from '../helpers/dbErrorHandler.js'
 
-const SAFE_FIELDS = 'name email updated created'
+const SAFE_FIELDS = 'name email role updated created'
 
-// POST /api/users  (sign up)
+// sign up
 const create = async (req, res) => {
+  delete req.body.role
   const user = new User(req.body)
   try {
     await user.save()
@@ -47,6 +48,7 @@ const read = (req, res) => {
 const update = async (req, res) => {
   try {
     let user = req.profile
+    delete req.body.role
     user = extend(user, req.body)
     user.updated = Date.now()
     await user.save()

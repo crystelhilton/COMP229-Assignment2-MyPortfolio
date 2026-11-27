@@ -1,10 +1,8 @@
 import { useState } from "react"
-import { useNavigate } from "react-router-dom"
+import { create } from "../api/api-contact.js"
 
 function Contact() {
-  const navigate = useNavigate()
-
-  // Stores the information entered in the form
+  // form data
   const [formData, setFormData] = useState({
     firstName: "",
     lastName: "",
@@ -13,7 +11,9 @@ function Contact() {
     message: ""
   })
 
-  // Updates the form when the user types
+  const [status, setStatus] = useState({ sent: false, error: "" })
+
+  // update form when typing
   const handleChange = (event) => {
     const { name, value } = event.target
 
@@ -23,19 +23,37 @@ function Contact() {
     })
   }
 
-  // Captures the form and returns to the home page
   const handleSubmit = (event) => {
     event.preventDefault()
 
-    console.log("Contact form:", formData)
+    const contact = {
+      firstname: formData.firstName,
+      lastname: formData.lastName,
+      email: formData.email,
+      contactNumber: formData.contactNumber,
+      message: formData.message
+    }
 
-    navigate("/")
+    create(contact).then((data) => {
+      if (data && data.error) {
+        setStatus({ sent: false, error: data.error })
+      } else {
+        setStatus({ sent: true, error: "" })
+        setFormData({
+          firstName: "",
+          lastName: "",
+          contactNumber: "",
+          email: "",
+          message: ""
+        })
+      }
+    })
   }
 
   return (
     <main className="contact-page">
 
-      {/* Contact heading */}
+      {/* heading */}
       <section className="contact-hero">
         <div className="section-container">
 
@@ -53,11 +71,11 @@ function Contact() {
       </section>
 
 
-      {/* Contact information and form */}
+      {/* contact section */}
       <section className="contact-section">
         <div className="section-container contact-grid">
 
-          {/* My contact information */}
+          {/* my info */}
           <aside className="contact-information">
 
             <p className="section-label">
@@ -120,7 +138,7 @@ function Contact() {
           </aside>
 
 
-          {/* Contact form */}
+          {/* form */}
           <div className="contact-form-container">
 
             <div className="contact-form-heading">
@@ -237,6 +255,14 @@ function Contact() {
 
               </div>
 
+
+              {status.error && <p className="form-error">{status.error}</p>}
+
+              {status.sent && (
+                <p className="form-success">
+                  Thank you, your message was sent.
+                </p>
+              )}
 
               <div className="form-submit-area">
 

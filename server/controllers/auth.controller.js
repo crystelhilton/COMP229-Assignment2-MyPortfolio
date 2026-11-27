@@ -3,7 +3,7 @@ import jwt from 'jsonwebtoken'
 import { expressjwt } from 'express-jwt'
 import config from '../../config/config.js'
 
-// POST /auth/signin
+// sign in
 const signin = async (req, res) => {
   try {
     const user = await User.findOne({ email: req.body.email })
@@ -15,28 +15,27 @@ const signin = async (req, res) => {
     res.cookie('t', token, { expire: new Date() + 9999 })
     return res.json({
       token,
-      user: { _id: user._id, name: user.name, email: user.email }
+      user: { _id: user._id, name: user.name, email: user.email, role: user.role }
     })
   } catch (err) {
     return res.status(401).json({ error: 'Could not sign in' })
   }
 }
 
-// GET /auth/signout
+// sign out
 const signout = (req, res) => {
   res.clearCookie('t')
   return res.status(200).json({ message: 'signed out' })
 }
 
-// Middleware: request must carry a valid "Authorization: Bearer <token>" header.
-// The decoded token is placed on req.auth
+// checks the token
 const requireSignin = expressjwt({
   secret: config.jwtSecret,
   algorithms: ['HS256'],
   requestProperty: 'auth'
 })
 
-// Middleware: signed-in user may only change their own profile
+// user can only change their own profile
 const hasAuthorization = (req, res, next) => {
   const authorized =
     req.profile && req.auth && req.profile._id.toString() === req.auth._id
@@ -46,4 +45,16 @@ const hasAuthorization = (req, res, next) => {
   next()
 }
 
-export default { signin, signout, requireSignin, hasAuthorization }
+const isAdmin = async (req, res, next) => {
+  try {
+    const user = await User.findById(req.auth._id)
+    if (!user || user.role !== 'Admin') {
+      return res.status(403).json({ error: 'User is not an Admin' })
+    }
+    next()
+  } catch (err) {
+    return res.status(403).json({ error: 'User is not an Admin' })
+  }
+}
+
+export default { signin, signout, requireSignin, hasAuthorization, isAdmin }

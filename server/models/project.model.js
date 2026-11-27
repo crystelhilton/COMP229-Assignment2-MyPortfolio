@@ -13,5 +13,4 @@ const ProjectSchema = new mongoose.Schema({
   description: { type: String, trim: true }
 })
 
-// Third argument forces the exact collection name "projects"
 export default mongoose.model('Project', ProjectSchema, 'projects')

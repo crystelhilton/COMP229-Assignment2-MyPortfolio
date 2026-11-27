@@ -1,10 +1,16 @@
-import { NavLink } from 'react-router-dom'
+import { NavLink, useNavigate, useLocation } from 'react-router-dom'
+import auth from '../lib/auth-helper.js'
 
 function Navbar() {
+  const navigate = useNavigate()
+  useLocation()
+
+  const jwt = auth.isAuthenticated()
+
   return (
     <nav className="navbar" aria-label="Main navigation">
 
-      {/* Displays my name and links back to the home page */}
+      {/* my name and logo */}
       <NavLink to="/" className="brand" aria-label="Crystel Hilton home">
         <div className="logo" aria-hidden="true">
           CH
@@ -19,7 +25,7 @@ function Navbar() {
         </div>
       </NavLink>
 
-      {/* Main navigation links */}
+      {/* links */}
       <div className="nav-links">
         <NavLink to="/">Home</NavLink>
         <NavLink to="/about">About</NavLink>
@@ -27,6 +33,29 @@ function Navbar() {
         <NavLink to="/education">Education</NavLink>
         <NavLink to="/services">Services</NavLink>
         <NavLink to="/contact">Contact</NavLink>
+
+        {!jwt && (
+          <>
+            <NavLink to="/signup">Sign Up</NavLink>
+            <NavLink to="/signin">Sign In</NavLink>
+          </>
+        )}
+
+        {jwt && (
+          <>
+            <NavLink to="/messages">Messages</NavLink>
+            <span className="nav-user">
+              {jwt.user.name}{auth.isAdmin() && ' (Admin)'}
+            </span>
+            <button
+              type="button"
+              className="nav-signout"
+              onClick={() => auth.clearJWT(() => navigate('/'))}
+            >
+              Sign Out
+            </button>
+          </>
+        )}
       </div>
 
     </nav>

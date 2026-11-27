@@ -4,7 +4,7 @@ function About() {
   return (
     <main className="about-page">
 
-      {/* Introduces me and my professional background */}
+      {/* about me */}
       <section className="about-hero">
         <div className="section-container about-hero-grid">
 
@@ -42,7 +42,7 @@ function About() {
               in Digital Health Engineering Technology.
             </p>
 
-            {/* Opens my professional resume */}
+            {/* resume */}
             <a
               href="/Crystel_Hilton_General_Professional_Resume.pdf"
               target="_blank"
@@ -57,7 +57,7 @@ function About() {
       </section>
 
 
-      {/* Shows how my professional background connects to digital health */}
+      {/* my background */}
       <section className="about-journey">
         <div className="section-container">
 
@@ -126,7 +126,7 @@ function About() {
       </section>
 
 
-      {/* Highlights the skills and experience I bring */}
+      {/* my skills */}
       <section className="about-strengths">
         <div className="section-container strengths-layout">
 

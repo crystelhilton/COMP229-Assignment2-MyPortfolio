@@ -10,13 +10,14 @@ const UserSchema = new mongoose.Schema({
     match: [/.+\@.+\..+/, 'Please fill a valid email address'],
     required: 'Email is required'
   },
+  role: { type: String, enum: ['user', 'Admin'], default: 'user' },
   hashed_password: { type: String, required: 'Password is required' },
   salt: String,
   created: { type: Date, default: Date.now },
   updated: { type: Date, default: Date.now }
 })
 
-// "password" is a virtual field: the plain text is never stored, only its hash
+// hash the password
 UserSchema.virtual('password')
   .set(function (password) {
     this._password = password

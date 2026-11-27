@@ -4,18 +4,18 @@ import authCtrl from '../controllers/auth.controller.js'
 
 const router = express.Router()
 
-// POST is public so the Contact form on the frontend can submit
+// anyone can send a message
 router
   .route('/api/contacts')
-  .get(contactCtrl.list)
+  .get(authCtrl.requireSignin, contactCtrl.list)
   .post(contactCtrl.create)
-  .delete(authCtrl.requireSignin, contactCtrl.removeAll)
+  .delete(authCtrl.requireSignin, authCtrl.isAdmin, contactCtrl.removeAll)
 
 router
   .route('/api/contacts/:contactId')
-  .get(contactCtrl.read)
-  .put(authCtrl.requireSignin, contactCtrl.update)
-  .delete(authCtrl.requireSignin, contactCtrl.remove)
+  .get(authCtrl.requireSignin, contactCtrl.read)
+  .put(authCtrl.requireSignin, authCtrl.isAdmin, contactCtrl.update)
+  .delete(authCtrl.requireSignin, authCtrl.isAdmin, contactCtrl.remove)
 
 router.param('contactId', contactCtrl.contactByID)
 

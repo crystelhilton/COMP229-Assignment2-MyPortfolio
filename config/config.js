@@ -1,7 +1,7 @@
 import dotenv from 'dotenv'
 import { fileURLToPath } from 'url'
 
-// Load environment variables from .env file
+// load .env
 dotenv.config({ path: fileURLToPath(new URL('../.env', import.meta.url)) })
 
 const config = {

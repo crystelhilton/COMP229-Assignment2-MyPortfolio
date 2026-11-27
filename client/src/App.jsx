@@ -7,15 +7,19 @@ import Projects from './pages/Projects'
 import Education from './pages/Education'
 import Services from './pages/Services'
 import Contact from './pages/Contact'
+import Signup from './pages/Signup'
+import Signin from './pages/Signin'
+import Messages from './pages/Messages'
+import PrivateRoute from './lib/PrivateRoute'
 import './App.css'
 
 function App() {
   return (
     <>
-      {/* Displays the navigation bar on every page */}
+      {/* navbar */}
       <Navbar />
 
-      {/* Controls which page is displayed based on the URL */}
+      {/* pages */}
       <main>
         <Routes>
           <Route path="/" element={<Home />} />
@@ -24,10 +28,20 @@ function App() {
           <Route path="/education" element={<Education />} />
           <Route path="/services" element={<Services />} />
           <Route path="/contact" element={<Contact />} />
+          <Route path="/signup" element={<Signup />} />
+          <Route path="/signin" element={<Signin />} />
+          <Route
+            path="/messages"
+            element={
+              <PrivateRoute>
+                <Messages />
+              </PrivateRoute>
+            }
+          />
         </Routes>
       </main>
 
-      {/* Displays the footer on every page */}
+      {/* footer */}
       <Footer />
     </>
   )

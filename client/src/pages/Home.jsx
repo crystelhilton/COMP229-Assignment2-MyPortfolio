@@ -5,7 +5,7 @@ function Home() {
   return (
     <main className="home-page">
 
-      {/* Introduces me and the purpose of my portfolio */}
+      {/* intro */}
       <section className="home-hero">
         <div className="home-hero-inner">
 
@@ -43,7 +43,7 @@ function Home() {
             </div>
           </div>
 
-          {/* Displays my personal logo */}
+          {/* logo */}
           <div className="home-brand-visual">
             <div className="logo-glow"></div>
 
@@ -58,7 +58,7 @@ function Home() {
       </section>
 
 
-      {/* Displays my main professional and technical areas */}
+      {/* what I do */}
       <section className="focus-section">
         <div className="section-container">
 
@@ -146,7 +146,7 @@ function Home() {
       </section>
 
 
-      {/* Explains how my previous experience connects to technology */}
+      {/* my experience */}
       <section className="story-section">
         <div className="section-container story-grid">
 
@@ -183,7 +183,7 @@ function Home() {
       </section>
 
 
-      {/* Provides a link to view my projects */}
+      {/* link to projects */}
       <section className="projects-callout">
         <div className="section-container projects-callout-inner">
 

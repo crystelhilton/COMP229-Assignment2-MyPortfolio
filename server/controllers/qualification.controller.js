@@ -23,7 +23,7 @@ const list = async (req, res) => {
   }
 }
 
-// Runs whenever a route contains :qualificationId and attaches the document to req
+// find qualification by id
 const qualificationByID = async (req, res, next, id) => {
   try {
     const qualification = await Qualification.findById(id)

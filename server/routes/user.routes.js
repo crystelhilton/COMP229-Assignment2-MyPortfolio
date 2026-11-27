@@ -8,9 +8,9 @@ router
   .route('/api/users')
   .get(userCtrl.list)
   .post(userCtrl.create) // sign up is public
-  .delete(authCtrl.requireSignin, userCtrl.removeAll)
+  .delete(authCtrl.requireSignin, authCtrl.isAdmin, userCtrl.removeAll)
 
-// Protected: must be signed in AND be the owner of the profile to change it
+// must be signed in
 router
   .route('/api/users/:userId')
   .get(authCtrl.requireSignin, userCtrl.read)

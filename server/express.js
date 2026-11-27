@@ -26,7 +26,7 @@ app.use('/', qualificationRoutes)
 app.use('/', userRoutes)
 app.use('/', authRoutes)
 
-// Catch unauthorised errors thrown by express-jwt
+// error if no token
 app.use((err, req, res, next) => {
   if (err.name === 'UnauthorizedError') {
     res.status(401).json({ error: err.name + ': ' + err.message })

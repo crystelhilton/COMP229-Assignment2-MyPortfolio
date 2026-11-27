@@ -1,8 +1,13 @@
+import * as qualificationApi from '../api/api-qualification.js'
+import RecordList from '../components/RecordList'
+
+const api = { ...qualificationApi, idName: 'qualificationId', objectName: 'qualification' }
+
 function Education() {
   return (
     <main className="education-page">
 
-      {/* Introduces my educational background */}
+      {/* education */}
       <section className="education-hero">
         <div className="section-container">
 
@@ -24,7 +29,7 @@ function Education() {
       </section>
 
 
-      {/* Displays my current education */}
+      {/* current program */}
       <section className="education-main">
         <div className="section-container">
 
@@ -52,7 +57,7 @@ function Education() {
                 digital technologies used within healthcare environments.
               </p>
 
-              {/* Lists the main areas of my current program */}
+              {/* courses */}
               <div className="education-focus">
 
                 <div>
@@ -97,7 +102,7 @@ function Education() {
           </div>
 
 
-          {/* Displays my fashion and design education */}
+          {/* fashion and design */}
           <div className="education-entry previous-education">
 
             <div className="education-marker">
@@ -121,7 +126,7 @@ function Education() {
           </div>
 
 
-          {/* Displays my psychology education */}
+          {/* psychology */}
           <div className="education-entry psychology-education">
 
             <div className="education-marker">
@@ -157,7 +162,7 @@ function Education() {
       </section>
 
 
-      {/* Explains how my educational backgrounds connect */}
+      {/* how it connects */}
       <section className="education-connection">
 
         <div className="section-container education-connection-grid">
@@ -196,6 +201,8 @@ function Education() {
         </div>
 
       </section>
+
+      <RecordList label="Qualification" api={api} />
 
     </main>
   )
