@@ -13,7 +13,9 @@ function Navbar() {
       {/* my name and logo */}
       <NavLink to="/" className="brand">
         <div className="logo" aria-hidden="true">
-          CH
+          <span>C</span>
+          <span className="logo-line"></span>
+          <span>H</span>
         </div>
 
         <div className="brand-text">

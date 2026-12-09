@@ -4482,25 +4482,37 @@ footer {
   object-fit: cover;
 }
 
-.hero-logo-badge {
-  position: absolute;
-  z-index: 3;
-  right: 4%;
-  bottom: 6%;
-  width: 170px;
-  height: auto;
-  border-radius: 12px;
-  box-shadow: 0 14px 30px rgba(26, 23, 20, 0.25);
-}
 
 .footer-links {
   display: flex;
   gap: 18px;
 }
 
-@media (max-width: 600px) {
-  .hero-logo-badge {
-    width: 120px;
-    right: 0;
-  }
+
+/* new logo: C | H */
+
+.navbar .logo {
+  width: auto;
+  height: auto;
+  gap: 9px;
+  padding: 0 4px 0 0;
+  border: none;
+  border-radius: 0;
+  background: none;
+  color: #7A5A12;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.9rem;
+  font-style: normal;
+  line-height: 1;
+}
+
+.logo-line {
+  display: block;
+  width: 1.5px;
+  height: 30px;
+  background: #C9A24D;
+}
+
+.brand-name {
+  letter-spacing: 4px;
 }

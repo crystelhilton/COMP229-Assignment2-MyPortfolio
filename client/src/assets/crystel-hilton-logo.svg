@@ -1,27 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" role="img" aria-labelledby="logoTitle">
-  <title id="logoTitle">Crystel Hilton logo</title>
-  <defs>
-    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#F1DDA6"/>
-      <stop offset="0.45" stop-color="#C9A24D"/>
-      <stop offset="1" stop-color="#8E6A21"/>
-    </linearGradient>
-  </defs>
-
-  <!-- black card -->
-  <rect width="600" height="420" rx="22" fill="#1A1714"/>
-
-  <!-- ring -->
-  <circle cx="300" cy="165" r="112" fill="none" stroke="url(#gold)" stroke-width="2.5"/>
-  <circle cx="300" cy="165" r="100" fill="none" stroke="#C9A24D" stroke-opacity="0.35" stroke-width="1"/>
-
-  <!-- C and H -->
-  <text x="252" y="208" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="128" font-style="italic" fill="url(#gold)">C</text>
-  <text x="336" y="208" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="128" fill="url(#gold)">H</text>
-  <line x1="230" y1="232" x2="370" y2="232" stroke="url(#gold)" stroke-width="1.5"/>
-
-
-  <!-- name -->
-  <text x="300" y="338" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="32" letter-spacing="11" fill="#F3EBDD">CRYSTEL HILTON</text>
-  <text x="300" y="376" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" letter-spacing="5" fill="#C9A24D">DIGITAL HEALTH · TECHNOLOGY</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" role="img" aria-label="Crystel Hilton logo"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E9D29A"/><stop offset=".5" stop-color="#C9A24D"/><stop offset="1" stop-color="#9A7428"/></linearGradient></defs><rect width="600" height="300" fill="#1A1714"/>
+<text x="262" y="175" text-anchor="end" font-family="Georgia, serif" font-size="96" fill="url(#g)">C</text>
+<line x1="300" y1="80" x2="300" y2="190" stroke="#C9A24D" stroke-width="2"/>
+<text x="338" y="175" text-anchor="start" font-family="Georgia, serif" font-size="96" fill="url(#g)">H</text>
+<text x="300" y="240" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" letter-spacing="9" fill="#F3EBDD">CRYSTEL HILTON</text></svg>

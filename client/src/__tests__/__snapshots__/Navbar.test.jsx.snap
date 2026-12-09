@@ -16,7 +16,15 @@ exports[`Navbar matches the snapshot 1`] = `
         aria-hidden="true"
         class="logo"
       >
-        CH
+        <span>
+          C
+        </span>
+        <span
+          class="logo-line"
+        />
+        <span>
+          H
+        </span>
       </div>
       <div
         class="brand-text"
