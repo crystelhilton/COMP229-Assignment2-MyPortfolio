@@ -4,6 +4,7 @@ import cookieParser from 'cookie-parser'
 import compress from 'compression'
 import cors from 'cors'
 import helmet from 'helmet'
+import path from 'path'
 
 import contactRoutes from './routes/contact.routes.js'
 import projectRoutes from './routes/project.routes.js'
@@ -17,7 +18,16 @@ app.use(bodyParser.json())
 app.use(bodyParser.urlencoded({ extended: true }))
 app.use(cookieParser())
 app.use(compress())
-app.use(helmet())
+// allow the tableau dashboard on the projects page
+app.use(
+  helmet({
+    contentSecurityPolicy: {
+      directives: {
+        'frame-src': ["'self'", 'https://public.tableau.com'],
+      },
+    },
+  })
+)
 app.use(cors())
 
 app.use('/', contactRoutes)
@@ -25,6 +35,15 @@ app.use('/', projectRoutes)
 app.use('/', qualificationRoutes)
 app.use('/', userRoutes)
 app.use('/', authRoutes)
+
+// React build files
+const CURRENT_WORKING_DIR = process.cwd()
+app.use(express.static(path.join(CURRENT_WORKING_DIR, 'client/dist')))
+
+// open React pages like /contact directly
+app.get(/^\/(?!api|auth).*/, (req, res) => {
+  res.sendFile(path.join(CURRENT_WORKING_DIR, 'client/dist/index.html'))
+})
 
 // error if no token
 app.use((err, req, res, next) => {
