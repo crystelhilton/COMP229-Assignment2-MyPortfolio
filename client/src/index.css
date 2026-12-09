@@ -2,8 +2,8 @@
 
 :root {
   font-family: Inter, Arial, Helvetica, sans-serif;
-  color: #1A1714;
-  background-color: #FBF8F2;
+  color: #111111;
+  background-color: #FFFFFF;
   line-height: 1.6;
   font-weight: 400;
 
@@ -23,8 +23,8 @@ body {
   margin: 0;
   min-width: 320px;
   min-height: 100vh;
-  background-color: #FBF8F2;
-  color: #1A1714;
+  background-color: #FFFFFF;
+  color: #111111;
 }
 
 a {

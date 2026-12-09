@@ -34,6 +34,8 @@ function Projects() {
       <section className="featured-projects">
         <div className="section-container">
 
+          <h2 className="visually-hidden">All projects</h2>
+
           <div className="project-filters" role="group" aria-label="Filter projects">
             {filters.map((f) => (
               <button
