@@ -2,7 +2,7 @@ describe('My Portfolio', () => {
   it('loads the home page', () => {
     cy.visit('/')
     cy.contains('CRYSTEL HILTON')
-    cy.contains('Connecting healthcare')
+    cy.contains("Hello, I'm")
   })
 
   it('goes to each page from the navbar', () => {
