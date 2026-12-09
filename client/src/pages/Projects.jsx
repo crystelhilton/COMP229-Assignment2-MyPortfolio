@@ -1,9 +1,20 @@
+import { useState } from 'react'
 import * as projectApi from '../api/api-project.js'
 import RecordList from '../components/RecordList'
+import ProjectCard from '../components/ProjectCard'
+import projects from '../data/projects.js'
 
 const api = { ...projectApi, idName: 'projectId', objectName: 'project' }
 
+const filters = ['All', 'Web Development', 'Software Design', 'Database']
+
 function Projects() {
+  const [filter, setFilter] = useState('All')
+
+  // show only the projects for the button I clicked
+  const shown =
+    filter === 'All' ? projects : projects.filter((p) => p.type === filter)
+
   return (
     <main className="projects-page">
 
@@ -14,16 +25,60 @@ function Projects() {
           <p className="section-label">SELECTED PROJECTS</p>
 
           <h1>
-            Exploring health data, web development,
-            and database systems.
+            Building websites, software and
+            database systems.
           </h1>
 
           <p className="projects-intro">
-            A selection of projects that demonstrate my experience with
-            data visualization, client-side development, database design,
-            and creating technology with practical applications.
+            Projects from my work as a junior developer and from my
+            courses, including full stack web apps, software design,
+            database design and health data.
           </p>
 
+        </div>
+      </section>
+
+
+      {/* featured projects */}
+      <section className="featured-projects">
+        <div className="section-container">
+
+          <div className="featured-header">
+            <div>
+              <p className="section-label">FEATURED WORK</p>
+              <h2>Recent projects</h2>
+            </div>
+
+            {/* filter buttons */}
+            <div className="project-filters" role="group" aria-label="Filter projects">
+              {filters.map((f) => (
+                <button
+                  key={f}
+                  type="button"
+                  className={filter === f ? 'filter-btn active' : 'filter-btn'}
+                  aria-pressed={filter === f}
+                  onClick={() => setFilter(f)}
+                >
+                  {f}
+                </button>
+              ))}
+            </div>
+          </div>
+
+          <div className="project-grid">
+            {shown.map((project) => (
+              <ProjectCard key={project.title} project={project} />
+            ))}
+          </div>
+
+        </div>
+      </section>
+
+
+      {/* more projects */}
+      <section className="more-projects-label">
+        <div className="section-container">
+          <p className="section-label">MORE PROJECTS</p>
         </div>
       </section>
 

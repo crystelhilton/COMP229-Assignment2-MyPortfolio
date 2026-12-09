@@ -1,5 +1,7 @@
 import { Link } from 'react-router-dom'
 import logo from '../assets/crystel-hilton-logo.png'
+import ProjectCard from '../components/ProjectCard'
+import projects from '../data/projects.js'
 
 function Home() {
   return (
@@ -184,6 +186,31 @@ function Home() {
 
 
       {/* link to projects */}
+      {/* featured projects */}
+      <section className="featured-projects home-featured">
+        <div className="section-container">
+
+          <div className="featured-header">
+            <div>
+              <p className="section-label">FEATURED WORK</p>
+              <h2>Things I have built</h2>
+            </div>
+
+            <Link to="/projects" className="story-link">
+              See all projects <span aria-hidden="true">→</span>
+            </Link>
+          </div>
+
+          <div className="project-grid three">
+            {projects.slice(0, 3).map((project) => (
+              <ProjectCard key={project.title} project={project} />
+            ))}
+          </div>
+
+        </div>
+      </section>
+
+
       <section className="projects-callout">
         <div className="section-container projects-callout-inner">
 
