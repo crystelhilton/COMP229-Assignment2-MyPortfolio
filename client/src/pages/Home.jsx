@@ -50,6 +50,12 @@ function Home() {
             program databases and design health information systems.
           </p>
 
+          <p className="who-text">
+            This semester I tested and deployed this portfolio with Jest,
+            Cypress and Render, and I am open to junior developer and
+            health informatics opportunities.
+          </p>
+
           <Link to="/about" className="who-link">
             More about me →
           </Link>
