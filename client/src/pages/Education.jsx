@@ -202,7 +202,12 @@ function Education() {
 
       </section>
 
-      <RecordList label="Qualification" api={api} />
+      <RecordList
+        label="Qualification"
+        kicker="CERTIFICATES"
+        heading="Courses and certificates"
+        api={api}
+      />
 
     </main>
   )

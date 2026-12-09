@@ -18,7 +18,7 @@ const emptyForm = {
   description: ''
 }
 
-function RecordList({ label, api }) {
+function RecordList({ label, kicker, heading, api }) {
   const [records, setRecords] = useState([])
   const [values, setValues] = useState(emptyForm)
   const [editingId, setEditingId] = useState(null)
@@ -115,12 +115,8 @@ function RecordList({ label, api }) {
     <section className="records-section">
       <div className="section-container">
 
-        <p className="section-label">{label.toUpperCase()} RECORDS</p>
-        <h2>{label} records from the database</h2>
-
-        {!jwt && (
-          <p className="records-note">Sign in as the Admin to add, edit or delete records.</p>
-        )}
+        <p className="section-label">{kicker}</p>
+        <h2>{heading}</h2>
 
         <div className="records-grid">
           {records.length === 0 && <p>No records yet.</p>}

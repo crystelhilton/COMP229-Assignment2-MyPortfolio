@@ -2,15 +2,16 @@ function ProjectCard({ project }) {
   return (
     <article className="project-card">
 
-      {/* picture */}
-      <div className="project-card-image">
-        <img src={project.image} alt={project.title} loading="lazy" />
-      </div>
+      {/* picture (some projects do not have one) */}
+      {project.image && (
+        <div className="project-card-image">
+          <img src={project.image} alt={project.title} loading="lazy" />
+        </div>
+      )}
 
       {/* info */}
       <div className="project-card-body">
-        <span className="project-card-type">{project.type}</span>
-        <p className="project-card-role">{project.role}</p>
+        <p className="project-card-role">{project.type} · {project.role}</p>
         <h3>{project.title}</h3>
         <p className="project-card-text">{project.description}</p>
 

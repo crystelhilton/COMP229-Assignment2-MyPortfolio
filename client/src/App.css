@@ -4516,3 +4516,30 @@ footer {
 .brand-name {
   letter-spacing: 4px;
 }
+
+/* projects page */
+
+.featured-projects .project-filters {
+  margin-bottom: 36px;
+}
+
+.dashboard-section {
+  padding: 80px 0;
+  background: #F3EBDD;
+  border-bottom: 1px solid #E7DAC3;
+}
+
+.dashboard-section h2 {
+  margin: 0 0 10px;
+  color: #3A332A;
+  font-size: clamp(1.8rem, 3vw, 2.4rem);
+}
+
+.dashboard-section .tableau-visual {
+  margin-top: 30px;
+}
+
+.project-card-role {
+  text-transform: none;
+  letter-spacing: 0.3px;
+}
