@@ -4565,3 +4565,63 @@ footer {
   background: #111111;
   color: #ffffff;
 }
+
+/* services page */
+
+.simple-services {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.simple-service {
+  padding: 28px;
+  background: #ffffff;
+  border: 1px solid #E6E6E6;
+  border-radius: 10px;
+}
+
+.simple-service h2 {
+  margin: 0 0 10px;
+  color: #1F1F1F;
+  font-size: 1.35rem;
+}
+
+.simple-service p {
+  margin: 0 0 14px;
+  color: #4A4A4A;
+  line-height: 1.7;
+}
+
+.simple-service-tools {
+  font-size: 0.9rem;
+}
+
+.simple-service-tools strong {
+  color: #7A5A12;
+}
+
+.services-contact {
+  padding: 70px 0;
+  text-align: center;
+  background: #F6F6F4;
+  border-top: 1px solid #E6E6E6;
+}
+
+.services-contact h2 {
+  margin: 0 0 24px;
+  color: #1F1F1F;
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+}
+
+@media (max-width: 900px) {
+  .simple-services {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .simple-services {
+    grid-template-columns: 1fr;
+  }
+}
