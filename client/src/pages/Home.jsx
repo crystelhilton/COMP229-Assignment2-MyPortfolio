@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import logo from '../assets/crystel-hilton-logo.svg'
+import photo from '../assets/crystel-hilton-hero.jpg'
 import ProjectCard from '../components/ProjectCard'
 import projects from '../data/projects.js'
 
@@ -45,14 +46,22 @@ function Home() {
             </div>
           </div>
 
-          {/* logo */}
+          {/* my photo with my logo */}
           <div className="home-brand-visual">
             <div className="logo-glow"></div>
+
+            <div className="hero-photo-frame">
+              <img
+                src={photo}
+                alt="Crystel Hilton"
+                className="hero-photo"
+              />
+            </div>
 
             <img
               src={logo}
               alt="Crystel Hilton logo, gold CH monogram"
-              className="hero-logo"
+              className="hero-logo-badge"
             />
           </div>
 

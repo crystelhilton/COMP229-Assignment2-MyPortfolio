@@ -7,11 +7,12 @@ function Footer() {
       {/* copyright */}
       <p>© 2026 Crystel Hilton. All rights reserved.</p>
 
-      {/* sign in is only for me (admin) */}
+      {/* sign in and sign up links */}
       {!auth.isAuthenticated() && (
-        <Link to="/signin" className="footer-admin">
-          Admin sign in
-        </Link>
+        <div className="footer-links">
+          <Link to="/signin" className="footer-admin">Sign In</Link>
+          <Link to="/signup" className="footer-admin">Sign Up</Link>
+        </div>
       )}
     </footer>
   )
