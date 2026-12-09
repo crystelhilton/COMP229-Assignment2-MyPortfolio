@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import logo from '../assets/crystel-hilton-logo.png'
+import logo from '../assets/crystel-hilton-logo.svg'
 import ProjectCard from '../components/ProjectCard'
 import projects from '../data/projects.js'
 
@@ -51,7 +51,7 @@ function Home() {
 
             <img
               src={logo}
-              alt="Crystel Hilton Digital Health Technology and Data logo"
+              alt="Crystel Hilton logo, gold CH monogram"
               className="hero-logo"
             />
           </div>

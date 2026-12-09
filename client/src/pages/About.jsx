@@ -1,4 +1,4 @@
-import profilePicture from '../assets/crystel-hilton-profile-picture.png'
+import profilePicture from '../assets/crystel-hilton-profile.jpg'
 
 function About() {
   return (

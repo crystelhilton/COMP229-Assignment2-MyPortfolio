@@ -7,7 +7,7 @@ describe('Navbar', () => {
     sessionStorage.clear()
   })
 
-  test('shows the page links and Sign Up / Sign In when signed out', () => {
+  test('shows the page links and no admin links when signed out', () => {
     render(
       <MemoryRouter>
         <Navbar />
@@ -16,8 +16,8 @@ describe('Navbar', () => {
     expect(screen.getByText('CRYSTEL HILTON')).toBeInTheDocument()
     expect(screen.getByText('Projects')).toBeInTheDocument()
     expect(screen.getByText('Contact')).toBeInTheDocument()
-    expect(screen.getByText('Sign Up')).toBeInTheDocument()
-    expect(screen.getByText('Sign In')).toBeInTheDocument()
+    expect(screen.queryByText('Messages')).not.toBeInTheDocument()
+    expect(screen.queryByText('Sign Out')).not.toBeInTheDocument()
   })
 
   test('shows Messages and Sign Out when signed in', () => {
@@ -32,7 +32,7 @@ describe('Navbar', () => {
     )
     expect(screen.getByText('Messages')).toBeInTheDocument()
     expect(screen.getByText('Sign Out')).toBeInTheDocument()
-    expect(screen.queryByText('Sign In')).not.toBeInTheDocument()
+    expect(screen.getByText('Crystel (Admin)')).toBeInTheDocument()
   })
 
   test('matches the snapshot', () => {

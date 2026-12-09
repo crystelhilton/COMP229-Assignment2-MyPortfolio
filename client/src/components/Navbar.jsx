@@ -11,7 +11,7 @@ function Navbar() {
     <nav className="navbar" aria-label="Main navigation">
 
       {/* my name and logo */}
-      <NavLink to="/" className="brand" aria-label="Crystel Hilton home">
+      <NavLink to="/" className="brand">
         <div className="logo" aria-hidden="true">
           CH
         </div>
@@ -33,13 +33,6 @@ function Navbar() {
         <NavLink to="/education">Education</NavLink>
         <NavLink to="/services">Services</NavLink>
         <NavLink to="/contact">Contact</NavLink>
-
-        {!jwt && (
-          <>
-            <NavLink to="/signup">Sign Up</NavLink>
-            <NavLink to="/signin">Sign In</NavLink>
-          </>
-        )}
 
         {jwt && (
           <>

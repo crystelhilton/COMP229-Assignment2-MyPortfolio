@@ -8,7 +8,6 @@ exports[`Navbar matches the snapshot 1`] = `
   >
     <a
       aria-current="page"
-      aria-label="Crystel Hilton home"
       class="brand active"
       data-discover="true"
       href="/"
@@ -79,20 +78,6 @@ exports[`Navbar matches the snapshot 1`] = `
         href="/contact"
       >
         Contact
-      </a>
-      <a
-        class=""
-        data-discover="true"
-        href="/signup"
-      >
-        Sign Up
-      </a>
-      <a
-        class=""
-        data-discover="true"
-        href="/signin"
-      >
-        Sign In
       </a>
     </div>
   </nav>
