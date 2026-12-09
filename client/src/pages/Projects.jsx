@@ -24,8 +24,10 @@ function Projects() {
           <p className="section-label">PROJECTS</p>
           <h1>My projects</h1>
           <p className="projects-intro">
-            Websites, apps and databases I have worked on at my job and
-            in my courses at Centennial College.
+            Selected work from my role as a junior software developer and
+            my Digital Health Engineering Technology courses: full stack
+            web applications, database programming, software systems
+            design and data visualization.
           </p>
         </div>
       </section>

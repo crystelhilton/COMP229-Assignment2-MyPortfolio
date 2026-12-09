@@ -13,16 +13,11 @@ function Education() {
 
           <p className="section-label">EDUCATION</p>
 
-          <h1>
-            Building a foundation across people, health,
-            design, and technology.
-          </h1>
+          <h1>Education</h1>
 
           <p className="education-intro">
-            My educational background brings together psychology,
-            design, and digital health technology. Each area has
-            contributed to how I understand people, solve problems,
-            and approach the development of practical technology.
+            My studies cover digital health technology, design and
+            psychology.
           </p>
 
         </div>
@@ -52,55 +47,24 @@ function Education() {
               <h3>Centennial College</h3>
 
               <p className="education-description">
-                A multidisciplinary technology program focused on
-                software development, databases, systems, data, and
-                digital technologies used within healthcare environments.
+                Advanced Diploma, January 2026 – present. The program
+                combines software development, database systems and health
+                information systems for work in healthcare technology.
               </p>
 
-              {/* courses */}
-              <div className="education-focus">
-
-                <div>
-                  <span>01</span>
-                  <h4>Software Development</h4>
-                  <p>
-                    Programming, object-oriented development,
-                    software engineering, and web applications.
-                  </p>
-                </div>
-
-                <div>
-                  <span>02</span>
-                  <h4>Database Systems</h4>
-                  <p>
-                    Relational database design, SQL, Oracle Database,
-                    data modelling, and database implementation.
-                  </p>
-                </div>
-
-                <div>
-                  <span>03</span>
-                  <h4>Digital Health Systems</h4>
-                  <p>
-                    Healthcare technology, health information systems,
-                    systems design, and technology-supported care.
-                  </p>
-                </div>
-
-                <div>
-                  <span>04</span>
-                  <h4>Web Technologies</h4>
-                  <p>
-                    HTML, CSS, JavaScript, React, client-side
-                    development, and modern web applications.
-                  </p>
-                </div>
-
-              </div>
-
+              <h4 className="course-heading">Courses</h4>
+              <ul className="course-list">
+                <li>Programming I and II (C#)</li>
+                <li>Database Concepts and Advanced Database Concepts (Oracle SQL, PL/SQL)</li>
+                <li>Client-Side Web Development (HTML, CSS, JavaScript)</li>
+                <li>Web Application Development (MERN: MongoDB, Express, React, Node.js)</li>
+                <li>Software Engineering Fundamentals</li>
+                <li>Software Systems Design (UML, design patterns)</li>
+                <li>Linux</li>
+                <li>Health Information Systems</li>
+              </ul>
             </div>
           </div>
-
 
           {/* fashion and design */}
           <div className="education-entry previous-education">
@@ -115,10 +79,11 @@ function Education() {
 
               <h3>George Brown College</h3>
 
+              <p className="education-location">Diploma with Honours • 2021–2022</p>
               <p className="education-description">
-                Developed skills in design, technical construction,
-                attention to detail, problem solving, and creating
-                solutions around the needs of the end user.
+                International Student Postsecondary Scholarship and Dean's
+                List every semester. Studied technical construction, pattern
+                making and design for the end user.
               </p>
 
             </div>
@@ -148,10 +113,8 @@ function Education() {
               </p>
 
               <p className="education-description">
-                Developed a foundation in psychology and human
-                behaviour, with additional academic studies in Biology.
-                This background contributes to my interest in
-                people-centred approaches to healthcare and technology.
+                Studies in psychology and human behaviour, with additional
+                courses in Biology.
               </p>
 
             </div>
@@ -161,46 +124,6 @@ function Education() {
         </div>
       </section>
 
-
-      {/* how it connects */}
-      <section className="education-connection">
-
-        <div className="section-container education-connection-grid">
-
-          <div>
-
-            <p className="section-label">
-              THE CONNECTION
-            </p>
-
-            <h2>
-              Different disciplines.
-              One approach to problem solving.
-            </h2>
-
-          </div>
-
-          <div className="connection-text">
-
-            <p>
-              My background spans psychology, design, healthcare,
-              and technology. Although these fields are different,
-              they share an important focus: understanding problems
-              and developing solutions for people.
-            </p>
-
-            <p>
-              I bring that perspective into digital health by combining
-              technical learning with attention to usability, accuracy,
-              accessibility, and the people who ultimately interact
-              with technology.
-            </p>
-
-          </div>
-
-        </div>
-
-      </section>
 
       <RecordList
         label="Qualification"

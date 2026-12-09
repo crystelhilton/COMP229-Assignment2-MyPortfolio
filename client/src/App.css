@@ -4570,7 +4570,7 @@ footer {
 
 .simple-services {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 24px;
 }
 
@@ -4907,4 +4907,114 @@ h3 {
   .touch-details {
     padding-top: 0;
   }
+}
+
+/* about: experience and skills */
+
+.about-experience,
+.about-skills {
+  padding: 80px 0;
+  border-bottom: 1px solid #E6E6E6;
+}
+
+.about-skills {
+  background: #F6F6F4;
+}
+
+.about-experience h2,
+.about-skills h2 {
+  margin: 0 0 40px;
+  color: #1F1F1F;
+  font-size: clamp(1.8rem, 3vw, 2.4rem);
+}
+
+.experience-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.experience-item {
+  display: grid;
+  grid-template-columns: 190px 1fr;
+  gap: 30px;
+  padding: 28px 0;
+  border-top: 1px solid #E6E6E6;
+}
+
+.experience-dates {
+  color: #7A5A12;
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
+.experience-item h3 {
+  margin: 0 0 4px;
+  color: #111111;
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.experience-place {
+  margin: 0 0 12px;
+  color: #4A4A4A;
+}
+
+.experience-item ul,
+.cert-list {
+  margin: 0;
+  padding-left: 18px;
+  color: #4A4A4A;
+  line-height: 1.7;
+}
+
+.skills-table {
+  margin: 0 0 40px;
+}
+
+.skills-row {
+  display: grid;
+  grid-template-columns: 190px 1fr;
+  gap: 30px;
+  padding: 16px 0;
+  border-top: 1px solid #E6E6E6;
+}
+
+.skills-row dt {
+  color: #111111;
+  font-weight: 600;
+}
+
+.skills-row dd {
+  margin: 0;
+  color: #4A4A4A;
+  line-height: 1.6;
+}
+
+.cert-heading {
+  margin: 0 0 12px;
+  color: #111111;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+@media (max-width: 700px) {
+  .experience-item,
+  .skills-row {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+}
+
+.course-heading {
+  margin: 24px 0 10px;
+  color: #111111;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.course-list {
+  margin: 0;
+  padding-left: 18px;
+  color: #4A4A4A;
+  line-height: 1.8;
 }

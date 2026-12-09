@@ -11,8 +11,8 @@ const projects = [
     role: 'Junior Software Developer',
     image: hatilleImg,
     description:
-      'Hatille is a colour analysis and personal style business in Ontario. I work on the website, including the colour try-on, the alterations finder, the shop and the booking pages.',
-    tags: ['HTML', 'CSS', 'JavaScript'],
+      'I develop and maintain the website for an Ontario colour analysis and personal style business, including a client-side colour try-on that analyses photos on the user’s device, an alterations finder, an online shop and consultation booking.',
+    tags: ['HTML', 'CSS', 'JavaScript', 'Responsive Design'],
     links: [{ label: 'Visit site', url: 'https://hatille.com' }],
   },
   {
@@ -21,8 +21,8 @@ const projects = [
     role: 'COMP229 group project',
     image: nousMetierImg,
     description:
-      'A job board for one-day, part-time and full-time jobs in Canada. I was the front end developer. I built the React pages and the contact form, and helped with the Cypress tests.',
-    tags: ['React', 'Node.js', 'Express', 'MongoDB'],
+      'A full stack MERN job board for one-day, part-time and full-time work in Canada, built by a team of four. As front end developer I built the React pages and redesigned interface, connected the contact form to the Express API, and wrote Cypress end-to-end tests. Deployed on Render with CI/CD from GitHub.',
+    tags: ['React', 'Node.js', 'Express', 'MongoDB', 'JWT', 'Cypress'],
     links: [
       { label: 'Live site', url: 'https://nous-metier-nzim.onrender.com' },
       { label: 'GitHub', url: 'https://github.com/deuxtrios/Nous-Metier' },
@@ -34,8 +34,8 @@ const projects = [
     role: 'COMP246 group project',
     image: voiceCareImg,
     description:
-      'A telehealth app that older adults can use with their voice. Our team wrote the requirements and the UML diagrams. I did the design patterns, the deployment and the demo.',
-    tags: ['UML', 'React', 'Web Speech API'],
+      'A voice-first telehealth system for older adults and people with disabilities. Our team produced the software requirements specification and UML design (use case, class, sequence and state diagrams, ERD). I applied the design patterns, including Observer, planned the deployment architecture and presented the working prototype.',
+    tags: ['UML', 'MVC', 'Design Patterns', 'React', 'Web Speech API'],
     links: [{ label: 'View demo', url: 'https://voice-care-connect.vercel.app' }],
   },
   {
@@ -44,8 +44,8 @@ const projects = [
     role: 'COMP214 group project',
     image: quickBiteImg,
     description:
-      'An Oracle database for a food delivery service with customers, restaurants, orders and ratings. I wrote the quickbite_pkg package.',
-    tags: ['Oracle', 'PL/SQL'],
+      'An Oracle database for a food delivery service with nine normalized tables, constraints and sample data, programmed with PL/SQL procedures, functions and triggers. I designed and wrote quickbite_pkg, the package that groups the main business operations.',
+    tags: ['Oracle', 'PL/SQL', 'Packages', 'Triggers'],
     links: [],
   },
   {
@@ -54,8 +54,8 @@ const projects = [
     role: 'Tableau dashboard',
     image: null,
     description:
-      'A Tableau dashboard that shows mortality trends in Ontario from 2013 to 2023. You can see it working further down this page.',
-    tags: ['Tableau', 'Health Data'],
+      'An interactive Tableau dashboard of Ontario mortality data from 2013 to 2023. I cleaned and structured the data, then built filters and charts to show trends across the ten years. It is embedded further down this page.',
+    tags: ['Tableau', 'Data Cleaning', 'Health Data'],
     links: [
       {
         label: 'Open in Tableau',
@@ -69,7 +69,7 @@ const projects = [
     role: 'Client-side web development',
     image: null,
     description:
-      'A restaurant website with home, menu, about and contact pages. It was my first multi-page site with HTML, CSS and JavaScript.',
+      'A multi-page restaurant website built with semantic HTML, CSS and JavaScript, with navigation, menu and interactive form pages, designed for a consistent layout and accessibility.',
     tags: ['HTML', 'CSS', 'JavaScript'],
     links: [{ label: 'Visit site', url: 'http://studentweb.cencol.ca/chilton/home.html' }],
   },
@@ -79,7 +79,7 @@ const projects = [
     role: 'Database design project',
     image: null,
     description:
-      'An Oracle database for an online store. It has tables for customers, products, vendors, orders, payments, shipping, returns and wishlists.',
+      'A normalized relational schema for an online store covering customers, products, vendors, orders, payments, shipments, returns, refunds and wishlists, implemented in Oracle SQL with primary and foreign keys.',
     tags: ['Oracle SQL', 'Data Modelling'],
     links: [],
   },

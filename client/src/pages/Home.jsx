@@ -24,7 +24,7 @@ function Home() {
           <p className="hello-role">
             Junior software developer +
             <br />
-            Digital health student
+            Digital Health Engineering Technology student
           </p>
 
           <Link to="/projects" className="pill-btn">
@@ -44,8 +44,10 @@ function Home() {
             <br />
             I'm a junior software developer and a Digital Health
             Engineering Technology student at Centennial College in
-            Toronto. I come from healthcare, quality assurance and
-            research, and now I build websites, apps and databases.
+            Toronto, with more than eight years of experience as a
+            medical laboratory technician, in quality assurance and in
+            project management. I build full stack web applications,
+            program databases and design health information systems.
           </p>
 
           <Link to="/about" className="who-link">
@@ -124,6 +126,13 @@ function Home() {
               <p className="touch-label">GitHub:</p>
               <a href="https://github.com/crystelhilton" target="_blank" rel="noopener noreferrer">
                 github.com/crystelhilton
+              </a>
+            </div>
+
+            <div>
+              <p className="touch-label">LinkedIn:</p>
+              <a href="https://www.linkedin.com/in/crystelhilton" target="_blank" rel="noopener noreferrer">
+                linkedin.com/in/crystelhilton
               </a>
             </div>
 

@@ -3,40 +3,52 @@ import { Link } from 'react-router-dom'
 function Services() {
   const services = [
     {
-      title: 'Web Development',
+      title: 'Full Stack Web Development',
       description:
-        'I build websites and web apps with React, Node.js and Express. I care about pages that are easy to use and work on phones too.',
-      tools: 'HTML, CSS, JavaScript, React, Node.js, C#, Git',
+        'Responsive web applications with a React front end and a Node.js, Express and MongoDB back end, including REST APIs, JWT authentication, role-based access and full CRUD functionality.',
+      tools: 'React, Node.js, Express, MongoDB, HTML, CSS, JavaScript',
     },
     {
-      title: 'Databases and SQL',
+      title: 'Database Design and Programming',
       description:
-        'I design databases, write SQL queries and build stored procedures, functions and triggers.',
-      tools: 'Oracle SQL, PL/SQL, MongoDB',
+        'Relational database design and normalization, advanced SQL, and PL/SQL programming with stored procedures, functions, triggers and packages, as well as document databases.',
+      tools: 'Oracle SQL, PL/SQL, SQL Developer, MongoDB',
     },
     {
-      title: 'Digital Health',
+      title: 'Software Systems Design',
       description:
-        'With my background in healthcare, I can help plan and build systems for patients, clinics and health information.',
-      tools: 'Systems design, UML, accessibility',
+        'Requirements analysis and system design with UML use case, class, sequence and state diagrams, MVC architecture and design patterns, with UX/UI and accessibility in mind.',
+      tools: 'UML, Visio, MVC, design patterns',
     },
     {
-      title: 'Testing and QA',
+      title: 'Digital Health and Health Information Systems',
       description:
-        'I test websites and apps, find bugs and write clear notes so they can be fixed.',
+        'Health information systems, clinical workflows, data privacy and interoperability, informed by seven years of work in a clinical medical laboratory using a Laboratory Information System.',
+      tools: 'LIS, health information systems, interoperability',
+    },
+    {
+      title: 'Programming',
+      description:
+        'Object-oriented applications with classes, inheritance, collections, file I/O and JSON serialization, plus scripting and command-line work on Linux.',
+      tools: 'C#, Python, Java, JavaScript, Linux/Unix',
+    },
+    {
+      title: 'Data Analytics and Visualization',
+      description:
+        'Cleaning, organizing and analysing data, then presenting it in clear dashboards and charts that support decisions.',
+      tools: 'Tableau, Excel, Python',
+    },
+    {
+      title: 'Quality Assurance and Testing',
+      description:
+        'Unit and end-to-end testing, API testing and performance audits, supported by quality-control and SOP practice from laboratory and production settings.',
       tools: 'Jest, Cypress, Postman, Lighthouse',
     },
     {
-      title: 'Dashboards',
+      title: 'Project Management',
       description:
-        'I turn data into charts and dashboards that are easy to read.',
-      tools: 'Tableau, Excel',
-    },
-    {
-      title: 'Research',
-      description:
-        'I can look into a problem, collect information and explain what I found in plain language.',
-      tools: 'Research, reports, presentations',
+        'Planning and delivering programs and team projects, from national anti-doping education programs to webinar series and Agile software projects.',
+      tools: 'Jira, Agile, GitHub',
     },
   ]
 
@@ -49,7 +61,9 @@ function Services() {
           <p className="section-label">SERVICES</p>
           <h1>What I can help with</h1>
           <p className="services-intro">
-            These are the areas I work in and the tools I use.
+            The areas I work in, built on my Digital Health Engineering
+            Technology studies and my experience in healthcare, quality
+            assurance and project management.
           </p>
         </div>
       </section>
