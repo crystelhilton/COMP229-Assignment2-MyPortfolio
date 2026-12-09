@@ -36,6 +36,13 @@ function Navbar() {
         <NavLink to="/services">Services</NavLink>
         <NavLink to="/contact">Contact</NavLink>
 
+        {!jwt && (
+          <>
+            <NavLink to="/signup">Sign Up</NavLink>
+            <NavLink to="/signin" className="nav-signin">Sign In</NavLink>
+          </>
+        )}
+
         {jwt && (
           <>
             <NavLink to="/messages">Messages</NavLink>

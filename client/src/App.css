@@ -4553,3 +4553,15 @@ footer {
   clip: rect(0 0 0 0);
   white-space: nowrap;
 }
+
+/* sign in button in the navbar */
+.nav-links a.nav-signin {
+  padding: 7px 16px;
+  border: 1.5px solid #C9A24D;
+  border-radius: 50px;
+}
+
+.nav-links a.nav-signin:hover {
+  background: #111111;
+  color: #ffffff;
+}

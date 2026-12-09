@@ -18,7 +18,7 @@ const emptyForm = {
   description: ''
 }
 
-function RecordList({ label, kicker, heading, api }) {
+function RecordList({ label, kicker, heading, api, signedInOnly = false }) {
   const [records, setRecords] = useState([])
   const [values, setValues] = useState(emptyForm)
   const [editingId, setEditingId] = useState(null)
@@ -110,6 +110,9 @@ function RecordList({ label, kicker, heading, api }) {
       }
     })
   }
+
+  // some lists are only shown after signing in
+  if (signedInOnly && !jwt) return null
 
   return (
     <section className="records-section">

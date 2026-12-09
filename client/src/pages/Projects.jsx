@@ -78,12 +78,13 @@ function Projects() {
         </div>
       </section>
 
-      {/* projects saved in my database */}
+      {/* project records (only shown when signed in, the admin can add, edit and delete) */}
       <RecordList
         label="Project"
-        kicker="MORE WORK"
-        heading="Other projects"
+        kicker="SIGNED IN"
+        heading="Manage projects"
         api={api}
+        signedInOnly={true}
       />
 
     </main>

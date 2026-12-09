@@ -87,6 +87,20 @@ exports[`Navbar matches the snapshot 1`] = `
       >
         Contact
       </a>
+      <a
+        class=""
+        data-discover="true"
+        href="/signup"
+      >
+        Sign Up
+      </a>
+      <a
+        class="nav-signin"
+        data-discover="true"
+        href="/signin"
+      >
+        Sign In
+      </a>
     </div>
   </nav>
 </DocumentFragment>
